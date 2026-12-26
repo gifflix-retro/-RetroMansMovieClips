@@ -14,7 +14,7 @@ The aim is a video that needs the user in it. "Best scene from X" is a clip. "Th
 1. Establish the starting point: a movie, a theme, or nothing yet. Ask only if the request can't be acted on.
 2. Pitch 5 ideas in the format below, strongest first. Vary the angles.
 3. Recommend one and say why. Wait for the user to choose.
-4. For the chosen idea, write a shot list: each scene, what happens in it, how long to show it, and what the user says over or around it.
+4. For the chosen idea, write a shot list: each scene, what happens in it, how long to show it, and what the user adds to it: narration or on-screen facts, whichever the profile says.
 
 ## Angles
 

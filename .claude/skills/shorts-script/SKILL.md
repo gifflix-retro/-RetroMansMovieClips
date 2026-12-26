@@ -17,6 +17,10 @@ Default to 30 to 45 seconds. Shorts can run up to 3 minutes, but YouTube blocks 
 4. **Payoff:** answer the hook in full.
 5. **Ending:** a last line that leads back into the first, or one specific question. Not both.
 
+## If the channel doesn't use voiceover
+
+Check the format in the profile. For on-screen facts, replace the Voiceover column with **Fact text**: one fact per card, 15 words or fewer, held long enough to read twice. Let the scene's own dialogue breathe between cards. Estimate length from the clip and card times instead of the spoken word count. The rules below about voiceover then apply to the fact text.
+
 ## Output
 
 Offer 3 hooks, then the full script using the best one:
@@ -30,6 +34,6 @@ Finish with the spoken word count and estimated length at 2.5 words per second. 
 
 - One idea per Short. Offer spare ideas as separate Shorts.
 - Write for the ear: short sentences, contractions, no lists of names.
-- Overlays are 6 words or fewer and add to the voiceover rather than repeat it. Keep them clear of the bottom and right edge, where YouTube's buttons sit.
+- Overlays alongside a voiceover are 6 words or fewer and add to the voiceover rather than repeat it. Keep them clear of the bottom and right edge, where YouTube's buttons sit.
 - The voiceover should carry the video. If it still works with the user's part removed, it needs more commentary.
 - Mark unverified facts **CHECK**. Never invent quotes or trivia.
