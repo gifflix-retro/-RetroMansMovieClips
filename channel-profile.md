@@ -10,7 +10,7 @@ This repo is public. Don't put emails, passwords, revenue or private links here.
 - **What the channel covers:** movies from every decade and genre. The test is whether the scene or the story behind it is interesting.
 - **Audience:** TODO
 - **Format:** two kinds of video: clips with movie facts, and clips on their own
-- **How facts are delivered:** TODO (on-screen text or voiceover? Assume on-screen text until confirmed)
+- **How facts are delivered:** on-screen text, no voiceover
 - **Voice:** nostalgic and warm, like a friend remembering the video store days (TODO: add one line you would really say)
 - **Never do:** TODO (topics, words or styles to avoid)
 - **Usual length:** TODO
